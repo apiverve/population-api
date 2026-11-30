@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/population?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [country] (required) - ISO 2 or 3-letter country code (e.g., US, USA, GB, GBR) [minLength: 2, maxLength: 3]
+/// * [country] (required) - ISO 2 or 3-letter country code (e.g., US, USA, GB, GBR). UK is accepted for GB [minLength: 2, maxLength: 3]
 /// * [year] - Specific year to retrieve data for (1960-present). Returns latest if not specified. [min: 1960, max: 2030]
 class PopulationClient {
   final String apiKey;
