@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_population: ^1.2.7
+  apiverve_population: ^1.2.8
 ```
 
 Then run:
@@ -63,7 +63,14 @@ void main() async {
         "population": 341784857,
         "populationFormatted": "341.78 million",
         "growthRate": 0.52,
-        "urbanPercent": 80.19
+        "density": 37.36,
+        "densityDerived": true,
+        "urbanPercent": 80.19,
+        "lifeExpectancy": 78.89,
+        "lifeExpectancyYear": 2024,
+        "worldRank": 3,
+        "rankedCountries": 217,
+        "worldPercent": 4.1603
       }
     ]
   }

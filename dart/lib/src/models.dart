@@ -84,14 +84,28 @@ class PopulationDataHistoricalItem {
   num? population;
   String? populationFormatted;
   num? growthRate;
+  num? density;
+  bool? densityDerived;
   num? urbanPercent;
+  num? lifeExpectancy;
+  num? lifeExpectancyYear;
+  num? worldRank;
+  num? rankedCountries;
+  num? worldPercent;
 
   PopulationDataHistoricalItem({
     this.year,
     this.population,
     this.populationFormatted,
     this.growthRate,
+    this.density,
+    this.densityDerived,
     this.urbanPercent,
+    this.lifeExpectancy,
+    this.lifeExpectancyYear,
+    this.worldRank,
+    this.rankedCountries,
+    this.worldPercent,
   });
 
   factory PopulationDataHistoricalItem.fromJson(Map<String, dynamic> json) => PopulationDataHistoricalItem(
@@ -99,7 +113,14 @@ class PopulationDataHistoricalItem {
       population: json['population'],
       populationFormatted: json['populationFormatted'],
       growthRate: json['growthRate'],
+      density: json['density'],
+      densityDerived: json['densityDerived'],
       urbanPercent: json['urbanPercent'],
+      lifeExpectancy: json['lifeExpectancy'],
+      lifeExpectancyYear: json['lifeExpectancyYear'],
+      worldRank: json['worldRank'],
+      rankedCountries: json['rankedCountries'],
+      worldPercent: json['worldPercent'],
     );
 }
 
