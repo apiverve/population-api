@@ -37,7 +37,14 @@ declare module '@apiverve/population' {
       population:          number | null;
       populationFormatted: null | string;
       growthRate:          number | null;
+      density:             number | null;
+      densityDerived:      boolean | null;
       urbanPercent:        number | null;
+      lifeExpectancy:      number | null;
+      lifeExpectancyYear:  number | null;
+      worldRank:           number | null;
+      rankedCountries:     number | null;
+      worldPercent:        number | null;
   }
 
   export default class populationWrapper {
