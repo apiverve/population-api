@@ -86,7 +86,14 @@ client = APIVerve::Population::Client.new(
         "population": 341784857,
         "populationFormatted": "341.78 million",
         "growthRate": 0.52,
-        "urbanPercent": 80.19
+        "density": 37.36,
+        "densityDerived": true,
+        "urbanPercent": 80.19,
+        "lifeExpectancy": 78.89,
+        "lifeExpectancyYear": 2024,
+        "worldRank": 3,
+        "rankedCountries": 217,
+        "worldPercent": 4.1603
       }
     ]
   }
