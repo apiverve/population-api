@@ -11,7 +11,7 @@ namespace APIVerve.API.PopulationData
     public class PopulationDataQueryOptions
     {
         /// <summary>
-        /// ISO 2 or 3-letter country code (e.g., US, USA, GB, GBR). UK is accepted for GB
+        /// ISO 2 or 3-letter country code (e.g., US, USA, GB, GBR) or the English country name (e.g., Germany). UK is accepted for GB
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }

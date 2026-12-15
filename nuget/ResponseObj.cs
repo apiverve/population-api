@@ -62,8 +62,29 @@ namespace APIVerve.API.PopulationData
         [JsonProperty("growthRate")]
         public double? GrowthRate { get; set; }
 
+        [JsonProperty("density")]
+        public double? Density { get; set; }
+
+        [JsonProperty("densityDerived")]
+        public bool? DensityDerived { get; set; }
+
         [JsonProperty("urbanPercent")]
         public double? UrbanPercent { get; set; }
+
+        [JsonProperty("lifeExpectancy")]
+        public double? LifeExpectancy { get; set; }
+
+        [JsonProperty("lifeExpectancyYear")]
+        public long? LifeExpectancyYear { get; set; }
+
+        [JsonProperty("worldRank")]
+        public long? WorldRank { get; set; }
+
+        [JsonProperty("rankedCountries")]
+        public long? RankedCountries { get; set; }
+
+        [JsonProperty("worldPercent")]
+        public double? WorldPercent { get; set; }
     }
 
     public partial class Premium
