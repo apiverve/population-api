@@ -32,8 +32,8 @@ paths:
             type: string
           required: true
           description: >-
-            ISO 2 or 3-letter country code (e.g., US, USA, GB, GBR). UK is
-            accepted for GB
+            ISO 2 or 3-letter country code (e.g., US, USA, GB, GBR) or the
+            English country name (e.g., Germany). UK is accepted for GB
           example: US
         - name: year
           in: query
@@ -74,7 +74,14 @@ paths:
                       population: 341784857
                       populationFormatted: 341.78 million
                       growthRate: 0.52
+                      density: 37.36
+                      densityDerived: true
                       urbanPercent: 80.19
+                      lifeExpectancy: 78.89
+                      lifeExpectancyYear: 2024
+                      worldRank: 3
+                      rankedCountries: 217
+                      worldPercent: 4.1603
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':
